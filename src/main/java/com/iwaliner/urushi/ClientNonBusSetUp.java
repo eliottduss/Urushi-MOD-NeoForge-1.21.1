@@ -37,7 +37,6 @@ import net.minecraftforge.client.ForgeHooksClient;
 import net.minecraftforge.client.event.*;
 import net.minecraftforge.client.gui.overlay.VanillaGuiOverlay;
 import net.minecraftforge.common.ToolActions;
-import net.minecraftforge.event.entity.player.AdvancementEvent;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.common.Mod;
 
@@ -123,10 +122,6 @@ public class ClientNonBusSetUp {
                     } else {
                         UrushiUtils.displayToggleKeyImage(guiGraphics, "connectable_block_blue", guiGraphics.guiWidth(),guiGraphics.guiHeight());
                     }
-                }else if(heldBlock instanceof SenbakokiBlock){
-                    UrushiUtils.displayImage(guiGraphics,"senbakoki",window);
-                }else if(heldBlock instanceof RiceCauldronBlock||heldBlock instanceof DirtFurnaceBlock){
-                    UrushiUtils.displayImage(guiGraphics,"rice_cauldron_and_dirt_furnace",window);
                 }
 
             }
@@ -137,40 +132,16 @@ public class ClientNonBusSetUp {
     @SubscribeEvent
     public static void renderTooltipEvent(RenderTooltipEvent.Pre event) {
         ItemStack stack = event.getItemStack();
-        Item heldItem=stack.getItem();
         GuiGraphics guiGraphics = event.getGraphics();
         Block heldBlock=Block.byItem(stack.getItem());
         if (heldBlock instanceof AbstractFramedBlock ||heldBlock instanceof FramedPaneBlock){
             UrushiUtils.displayImage(guiGraphics,"connectable_block",20,55);
-        }else if(heldBlock instanceof RiceCauldronBlock ||heldBlock instanceof DirtFurnaceBlock ||heldItem==ItemAndBlockRegister.raw_rice.get()){
-            UrushiUtils.displayImage(guiGraphics,"rice_cauldron_and_dirt_furnace",20,55);
         }else if(heldBlock instanceof Roof45Block){
             UrushiUtils.displayImage(guiGraphics,"roof_45",20,55);
         }else if(heldBlock instanceof Roof225Block){
             UrushiUtils.displayImage(guiGraphics,"roof_225",20,55);
-        }else if(heldBlock instanceof SenbakokiBlock||heldBlock==ItemAndBlockRegister.rice_crop.get()){
-            UrushiUtils.displayImage(guiGraphics,"senbakoki",20,55);
         }
 
     }
 
-    /*@SubscribeEvent
-    public static void renderTooltipEvent(ForgeHooksClient.renderMainMenu event) {
-        ItemStack stack = event.getItemStack();
-        Item heldItem=stack.getItem();
-        GuiGraphics guiGraphics = event.getGraphics();
-        Block heldBlock=Block.byItem(stack.getItem());
-        if (heldBlock instanceof AbstractFramedBlock ||heldBlock instanceof FramedPaneBlock){
-            UrushiUtils.displayImage(guiGraphics,"connectable_block",20,55);
-        }else if(heldBlock instanceof RiceCauldronBlock ||heldBlock instanceof DirtFurnaceBlock ||heldItem==ItemAndBlockRegister.raw_rice.get()){
-            UrushiUtils.displayImage(guiGraphics,"rice_cauldron_and_dirt_furnace",20,55);
-        }else if(heldBlock instanceof Roof45Block){
-            UrushiUtils.displayImage(guiGraphics,"roof_45",20,55);
-        }else if(heldBlock instanceof Roof225Block){
-            UrushiUtils.displayImage(guiGraphics,"roof_225",20,55);
-        }else if(heldBlock instanceof SenbakokiBlock||heldBlock==ItemAndBlockRegister.rice_crop.get()){
-            UrushiUtils.displayImage(guiGraphics,"senbakoki",20,55);
-        }
-
-    }*/
 }

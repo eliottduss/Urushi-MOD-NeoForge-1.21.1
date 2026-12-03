@@ -2,7 +2,6 @@ package com.iwaliner.urushi.item;
 
 import com.iwaliner.urushi.EntityRegister;
 import com.iwaliner.urushi.entiity.CushionEntity;
-import com.iwaliner.urushi.entiity.food.FoodEntity;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.BlockSource;
 import net.minecraft.core.Direction;

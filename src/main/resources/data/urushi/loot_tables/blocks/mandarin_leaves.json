@@ -130,26 +130,6 @@
           }
         }
       ]
-    },
-    {
-      "rolls": 1,
-      "bonus_rolls": 0,
-      "entries": [
-        {
-          "type": "minecraft:item",
-          "name": "urushi:mandarin",
-          "functions": [],
-          "conditions": [
-            {
-              "condition": "minecraft:block_state_property",
-              "block": "urushi:mandarin_leaves",
-              "properties": {
-                "age": "1"
-              }
-            }
-          ]
-        }
-      ]
     }
   ]
 }

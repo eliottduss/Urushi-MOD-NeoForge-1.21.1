@@ -1,13 +1,7 @@
 package com.iwaliner.urushi.block;
 
-import com.iwaliner.urushi.ItemAndBlockRegister;
-import com.iwaliner.urushi.util.UrushiUtils;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
-import net.minecraft.network.chat.Component;
-import net.minecraft.world.item.Item;
-import net.minecraft.world.item.ItemStack;
-import net.minecraft.world.item.TooltipFlag;
 import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.level.LevelReader;
@@ -16,8 +10,6 @@ import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.VoxelShape;
-
-import java.util.List;
 
 public class TwoDirectionShapedBlock extends HorizonalRotateBlock{
     public final   VoxelShape SHAPEA;
@@ -37,17 +29,6 @@ public class TwoDirectionShapedBlock extends HorizonalRotateBlock{
         }else{
             return SHAPEA;
         }
-    }
-    @Override
-    public void appendHoverText(ItemStack stack, @org.jetbrains.annotations.Nullable BlockGetter getter, List<Component> list, TooltipFlag flag) {
-        if(stack.getItem().equals(Item.byBlock(ItemAndBlockRegister.udon.get()))){
-            UrushiUtils.setInfo(list, "udon");
-        }else  if(stack.getItem().equals(Item.byBlock(ItemAndBlockRegister.alkaline_noodles.get()))){
-            UrushiUtils.setInfo(list, "alkaline_noodles");
-        }else  if(stack.getItem().equals(Item.byBlock(ItemAndBlockRegister.silkworm.get()))){
-            UrushiUtils.setInfo(list, "silkworm");
-        }
-
     }
     public BlockState updateShape(BlockState p_152926_, Direction p_152927_, BlockState p_152928_, LevelAccessor p_152929_, BlockPos p_152930_, BlockPos p_152931_) {
         return !p_152926_.canSurvive(p_152929_, p_152930_) ? Blocks.AIR.defaultBlockState() : super.updateShape(p_152926_, p_152927_, p_152928_, p_152929_, p_152930_, p_152931_);
