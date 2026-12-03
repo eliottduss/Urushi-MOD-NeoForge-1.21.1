@@ -7,14 +7,7 @@
     "BlockDisplayMixin",
     "DisplayMixin",
     "DisplayMixin2",
-    "IronBarsMixin",
-    "ItemEntityMixin",
-    "PlayerMixin",
-    "WeatherCommandMixin"
-  ],
-  "client": [
-    "LevelRendererMixin",
-    "MinecraftMixin"
+    "IronBarsMixin"
   ],
   "injectors": {
     "defaultRequire": 1

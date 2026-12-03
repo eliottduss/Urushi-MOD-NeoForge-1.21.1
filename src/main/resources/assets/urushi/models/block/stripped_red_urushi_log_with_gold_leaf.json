@@ -1,7 +1,0 @@
-{
-    "parent": "block/cube_column",
-    "textures": {
-        "end": "urushi:block/gold_leaf_block",
-        "side": "urushi:block/stripped_red_urushi_log"
-    }
-}

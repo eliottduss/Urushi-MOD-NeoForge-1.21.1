@@ -59,15 +59,6 @@ public class DoubledWoodenCabinetryBlock extends BaseEntityBlock {
         }
         BlockEntity blockentity = level.getBlockEntity(pos);
         if (blockentity instanceof DoubledWoodenCabinetryBlockEntity) {
-            if(player.getItemInHand(hand).getItem()== Items.BARRIER&&player.isCreative()){
-                for(int i=0;i< ModCoreUrushi.underDevelopmentList.size();i++){
-                    ((DoubledWoodenCabinetryBlockEntity) blockentity).setItem(i,new ItemStack(ModCoreUrushi.underDevelopmentList.get(i)));
-                }
-                for(int i=0;i<ModCoreUrushi.removedItemList.size();i++){
-                    ((DoubledWoodenCabinetryBlockEntity) blockentity).setItem(i+ModCoreUrushi.underDevelopmentList.size(),new ItemStack(ModCoreUrushi.removedItemList.get(i)));
-                }
-                return InteractionResult.SUCCESS;
-            }
             player.openMenu((DoubledWoodenCabinetryBlockEntity)blockentity);
             player.awardStat(Stats.OPEN_BARREL);
         }

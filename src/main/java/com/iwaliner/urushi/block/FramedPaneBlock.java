@@ -4,7 +4,6 @@ import com.google.common.collect.Maps;
 import com.iwaliner.urushi.ClientSetUp;
 import com.iwaliner.urushi.ConfigUrushi;
 import com.iwaliner.urushi.network.FramedBlockTextureConnectionProvider;
-import com.iwaliner.urushi.util.ElementUtils;
 import com.mojang.blaze3d.platform.InputConstants;
 import net.minecraft.ChatFormatting;
 import net.minecraft.Util;

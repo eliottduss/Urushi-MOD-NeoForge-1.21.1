@@ -1,7 +1,6 @@
 package com.iwaliner.urushi.block;
 
 import com.iwaliner.urushi.blockentity.BambooBasketBlockEntity;
-import com.iwaliner.urushi.blockentity.PlateBlockEntity;
 import com.iwaliner.urushi.util.UrushiUtils;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;

@@ -2,9 +2,7 @@ package com.iwaliner.urushi.block;
 
 import com.iwaliner.urushi.BlockEntityRegister;
 import com.iwaliner.urushi.ItemAndBlockRegister;
-import com.iwaliner.urushi.blockentity.FryerBlockEntity;
 import com.iwaliner.urushi.blockentity.InvisibleButtonBlockEntity;
-import com.iwaliner.urushi.blockentity.RiceCauldronBlockEntity;
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.MenuProvider;
 import net.minecraft.world.item.ItemStack;

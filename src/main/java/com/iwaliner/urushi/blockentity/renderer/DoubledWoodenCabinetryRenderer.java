@@ -2,7 +2,6 @@ package com.iwaliner.urushi.blockentity.renderer;
 
 import com.iwaliner.urushi.block.DoubledWoodenCabinetryBlock;
 import com.iwaliner.urushi.blockentity.DoubledWoodenCabinetryBlockEntity;
-import com.iwaliner.urushi.blockentity.SanboBlockEntity;
 import com.mojang.blaze3d.vertex.PoseStack;
 import com.mojang.math.Axis;
 import net.minecraft.client.renderer.MultiBufferSource;

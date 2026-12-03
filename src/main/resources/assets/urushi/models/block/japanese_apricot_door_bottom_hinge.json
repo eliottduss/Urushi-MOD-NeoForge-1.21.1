@@ -1,7 +1,0 @@
-{
-  "parent": "minecraft:block/door_bottom_rh",
-  "textures": {
-    "top": "urushi:block/ume_door_top",
-    "bottom": "urushi:block/ume_door_bottom"
-  }
-}

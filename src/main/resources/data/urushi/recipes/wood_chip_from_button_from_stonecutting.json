@@ -1,8 +1,0 @@
-{
-  "type": "minecraft:stonecutting",
-  "ingredient": {
-    "tag": "minecraft:wooden_buttons"
-  },
-  "result": "urushi:wood_chip",
-  "count": 4
-}
